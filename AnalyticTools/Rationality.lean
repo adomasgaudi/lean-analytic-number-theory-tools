@@ -1,0 +1,6 @@
+import AnalyticTools.Rationality.DimitrovIrrational
+import AnalyticTools.Rationality.EvenReduction
+import AnalyticTools.Rationality.Graeffe
+import AnalyticTools.Rationality.Kronecker
+import AnalyticTools.Rationality.Robinson
+import AnalyticTools.Rationality.RootOfUnity
